@@ -5,3 +5,7 @@ git init - intialise the folders
 git ls - file inside the folder
 git la
 git status
+git add gitcommand.txt - stage for perticular file
+git add * - stage for all file
+git commit -m "version1"
+git log
