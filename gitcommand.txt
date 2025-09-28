@@ -1,0 +1,7 @@
+git config --global user.name "tapasvssut"
+git config --global user.email "tapasbiswal458@gmail.com"
+git config --list
+git init - intialise the folders
+git ls - file inside the folder
+git la
+git status
